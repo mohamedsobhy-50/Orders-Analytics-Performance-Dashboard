@@ -6,7 +6,7 @@ An interactive and dynamic **Tableau Dashboard** designed to analyze sales order
 
 ## 📌 Dashboard Preview
 
-![Orders Report Dashboard](Screenshot%202026-08-20%20195120.jpg) 
+![Orders Report Dashboard](Screenshot From Project.png) 
 
 ---
 
